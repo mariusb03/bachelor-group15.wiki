@@ -1,4 +1,4 @@
-# [Back] (https://github.com/mariusb03/bachelor-group15)
+# [Back](https://github.com/mariusb03/bachelor-group15)
 
 # Welcome to the bachelor-group15 wiki!
 
