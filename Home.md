@@ -4,6 +4,6 @@
 
 # [Timetables and weekly reports](https://github.com/mariusb03/bachelor-group15/wiki/TimeTable)
 
-# [Sprints](https://github.com/mariusb03/bachelor-group15/wiki/Sprints)
+# [Gantt chart](https://github.com/mariusb03/bachelor-group15/wiki/Sprints)
 
 # [Sprint retrospectives](https://github.com/mariusb03/bachelor-group15/wiki/Sprint-retrospectives)
