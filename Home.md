@@ -6,4 +6,4 @@
 
 # [Gantt chart](https://github.com/mariusb03/bachelor-group15/wiki/Gantt-chart)
 
-# [Sprint retrospectives](https://github.com/mariusb03/bachelor-group15/wiki/Sprint-retrospectives)
+# [Sprint reports and retrospectives](https://github.com/mariusb03/bachelor-group15/wiki/Sprint-reports-and-retrospectives)
